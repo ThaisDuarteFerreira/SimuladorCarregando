@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.container > * {
+  grid-column: 2;
+  text-align: center;
+}
+
+h1 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 2rem;
+  margin: 20px;
+  padding: 10px;
+}
+.paragrafo-texto {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1.2rem;
+  margin: 10px;
+  padding: 10px;
+}
+
+.container span {
+  display: block;
+  margin: 10px;
+  font-size: 2rem;
+  padding: 10px;
+}
+
+.botao {
+  background-color: red;
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 20px;
+  margin: 10px;
+  border: 3px solid black;
+  border-radius: 5px;
+}
+
+.ativo {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-transform: uppercase;
+  padding: 10px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 30px;
+}
